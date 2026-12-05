@@ -12653,10 +12653,10 @@
       },
       "description": {
         "en": [
-          "If you kill a mob two new are spawning"
+          "If you kill a mob two new are spawning A creeper exploding at you counts too"
         ],
         "de": [
-          "Wenn du einen Mob tötest, spawnen zwei neue"
+          "Wenn du einen Mob tötest, spawnen zwei neue Ein Creeper, der bei dir explodiert, zählt auch"
         ]
       },
       "styled": {
@@ -12687,6 +12687,18 @@
               },
               {
                 "text": " are spawning"
+              }
+            ],
+            [
+              {
+                "text": "A "
+              },
+              {
+                "text": "creeper",
+                "color": "#AA00AA"
+              },
+              {
+                "text": " exploding at you counts too"
               }
             ]
           ],
@@ -12732,6 +12744,20 @@
                 "text": " are spawning",
                 "color": "#AAAAAA"
               }
+            ],
+            [
+              {
+                "text": "A ",
+                "color": "#AAAAAA"
+              },
+              {
+                "text": "creeper",
+                "color": "#AA00AA"
+              },
+              {
+                "text": " exploding at you counts too",
+                "color": "#AAAAAA"
+              }
             ]
           ]
         },
@@ -12765,6 +12791,18 @@
               },
               {
                 "text": " neue"
+              }
+            ],
+            [
+              {
+                "text": "Ein "
+              },
+              {
+                "text": "Creeper",
+                "color": "#AA00AA"
+              },
+              {
+                "text": ", der bei dir explodiert, zählt auch"
               }
             ]
           ],
@@ -12814,6 +12852,20 @@
                 "text": " neue",
                 "color": "#AAAAAA"
               }
+            ],
+            [
+              {
+                "text": "Ein ",
+                "color": "#AAAAAA"
+              },
+              {
+                "text": "Creeper",
+                "color": "#AA00AA"
+              },
+              {
+                "text": ", der bei dir explodiert, zählt auch",
+                "color": "#AAAAAA"
+              }
             ]
           ]
         }
@@ -12832,11 +12884,11 @@
       "description": {
         "en": [
           "If you kill a mob it spawns twice as many times as the previous time",
-          "Maximum are 512 Mobs each time"
+          "Maximum are 512 Mobs each time A creeper exploding at you counts too"
         ],
         "de": [
           "Wenn du einen Mob tötest, spawnen doppelt so viele wie beim vorherigen mal",
-          "Maximum beträgt 512 Mobs gleichzeitig"
+          "Maximum beträgt 512 Mobs gleichzeitig Ein Creeper, der bei dir explodiert, zählt auch"
         ]
       },
       "styled": {
@@ -12899,6 +12951,18 @@
               },
               {
                 "text": " Mobs each time"
+              }
+            ],
+            [
+              {
+                "text": "A "
+              },
+              {
+                "text": "creeper",
+                "color": "#FF5555"
+              },
+              {
+                "text": " exploding at you counts too"
               }
             ]
           ],
@@ -12982,6 +13046,20 @@
                 "text": " Mobs each time",
                 "color": "#AAAAAA"
               }
+            ],
+            [
+              {
+                "text": "A ",
+                "color": "#AAAAAA"
+              },
+              {
+                "text": "creeper",
+                "color": "#FF5555"
+              },
+              {
+                "text": " exploding at you counts too",
+                "color": "#AAAAAA"
+              }
             ]
           ]
         },
@@ -13044,6 +13122,18 @@
               },
               {
                 "text": " Mobs gleichzeitig"
+              }
+            ],
+            [
+              {
+                "text": "Ein "
+              },
+              {
+                "text": "Creeper",
+                "color": "#FF5555"
+              },
+              {
+                "text": ", der bei dir explodiert, zählt auch"
               }
             ]
           ],
@@ -13125,6 +13215,20 @@
               },
               {
                 "text": " Mobs gleichzeitig",
+                "color": "#AAAAAA"
+              }
+            ],
+            [
+              {
+                "text": "Ein ",
+                "color": "#AAAAAA"
+              },
+              {
+                "text": "Creeper",
+                "color": "#FF5555"
+              },
+              {
+                "text": ", der bei dir explodiert, zählt auch",
                 "color": "#AAAAAA"
               }
             ]
